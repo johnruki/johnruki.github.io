@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抠挖他的肠壁_肠道壁层结构科普与护理_肠壁屏障健康</title>
+<meta name="description" content="围绕抠挖他的肠壁这一话题，系统解析肠道壁层结构与肠道屏障机制，提供饮食调理、就诊指征与日常护理建议。">
+<meta name="keywords" content="抠挖他的肠壁,肠道壁层,肠道屏障,肠黏膜护理,肠道健康科普">
+<link rel="canonical" href="https://example.com/kou-wa-chang-bi/">
+<meta property="og:title" content="抠挖他的肠壁_肠道壁层结构科普与护理_肠壁屏障健康">
+<meta property="og:description" content="围绕抠挖他的肠壁这一话题，系统解析肠道壁层结构与肠道屏障机制，提供饮食调理、就诊指征与日常护理建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#134a47;
+  --brand-light:#5fa8a2;
+  --accent:#d4823c;
+  --accent-soft:#f3e2cf;
+  --bg:#f5f8f7;
+  --bg-alt:#eaf2f1;
+  --ink:#1c2a2a;
+  --ink-soft:#4a5c5b;
+  --line:#cfdedc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,74,71,.10);
+  --shadow-strong:0 18px 44px rgba(19,74,71,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h2{font-size:1.7rem;}
+h3{font-size:1.18rem;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;color:var(--brand-deep);letter-spacing:.02em;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 60%,var(--accent) 130%);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .75rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-alt);color:var(--brand-deep);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 78% -10%,rgba(212,130,60,.20),transparent 60%),
+    radial-gradient(900px 480px at 8% 10%,rgba(95,168,162,.24),transparent 62%),
+    linear-gradient(180deg,#eef5f4 0%,var(--bg) 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);margin-top:1rem;}
+.hero h1 em{
+  font-style:normal;color:var(--brand-deep);
+  background:linear-gradient(transparent 62%,rgba(212,130,60,.35) 62%);
+}
+.hero p.lead{font-size:1.04rem;color:var(--ink-soft);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-strong);color:#fff;}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);transform:translateY(-2px);color:var(--brand-deep);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-strong);border:6px solid #fff;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(19,74,71,.86);color:#eaf4f3;font-size:.82rem;
+  padding:.55rem .85rem;border-radius:12px;backdrop-filter:blur(4px);
+}
+
+/* sections */
+section{padding:3.4rem 0;scroll-margin-top:84px;}
+.section-alt{background:linear-gradient(180deg,var(--bg-alt) 0%,#f0f6f5 100%);}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{color:var(--brand-deep);}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 4px 14px rgba(19,74,71,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-strong);border-color:var(--brand-light);}
+.card h3{color:var(--brand-deep);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem;}
+.icon-chip{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--bg-alt);color:var(--brand-deep);font-size:1.15rem;margin-bottom:.85rem;
+  border:1px solid var(--line);
+}
+.list-check{list-style:none;padding:0;margin:0;}
+.list-check li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-soft);font-size:.95rem;}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;
+  background:var(--brand-light);
+}
+
+/* media split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4;}
+.split-reverse .split-media{order:2;}
+
+/* filter tabs */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.search-box{position:relative;}
+.search-box input{
+  width:min(260px,70vw);padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(95,168,162,.25);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1rem;pointer-events:none;
+}
+.result-count{font-size:.85rem;color:var(--ink-soft);}
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* article cards with actions */
+.article-card{display:flex;flex-direction:column;gap:.6rem;}
+.article-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.article-meta .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px solid var(--line);}
+.act-btn{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .78rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);background:#fff;}
+.act-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4d17;}
+
+/* FAQ */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+  transition:box-shadow .2s,border-color .2s;
+}
+.faq-item:hover{border-color:var(--brand-light);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--bg-alt);display:grid;place-items:center;font-size:.9rem;color:var(--brand-deep);transition:transform .25s,background .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--accent-soft);color:#8a4d17;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed var(--line);margin-left:.4rem;}
+.timeline-item{position:relative;padding-bottom:1.6rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.timeline-item:last-child{padding-bottom:0;}
+.timeline-item h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.25rem;}
+.timeline-item p{color:var(--ink-soft);font-size:.93rem;margin:0;}
+
+/* author band */
+.author-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#2a8a84);
+  color:#e8f4f3;border-radius:22px;padding:2.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-strong);
+}
+.author-band h2{color:#fff;margin-bottom:.4rem;}
+.author-band p{color:#d3e9e7;margin-bottom:1rem;max-width:62ch;}
+.author-avatar{width:86px;height:86px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.5);}
+.author-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.author-band .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;}
+
+/* footer */
+.site-footer{background:#12302e;color:#b9d2d0;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#b9d2d0;}
+.site-footer a:hover{color:#f0c89f;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fb3b0;}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#134a47;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow-strong);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,48,46,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1rem;z-index:300;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.7rem;
+  box-shadow:var(--shadow-strong);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep);}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{
+  margin-top:.8rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.3rem;cursor:pointer;font-family:inherit;font-size:.9rem;font-weight:600;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;z-index:120;
+  box-shadow:var(--shadow-strong);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .split-reverse .split-media{order:0;}
+  .author-band{grid-template-columns:1fr;text-align:left;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 0;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;width:min(1160px,92vw);margin-inline:auto;}
+  .main-nav a{border-radius:10px;}
+  h2{font-size:1.4rem;}
+  section{padding:2.4rem 0;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .author-band{padding:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抠挖他的肠壁",
+  "url":"https://example.com/kou-wa-chang-bi/",
+  "description":"围绕抠挖他的肠壁这一话题，系统解析肠道壁层结构与肠道屏障机制，提供饮食调理、就诊指征与日常护理建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"抠挖他的肠壁",
+    "url":"https://example.com/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抠挖他的肠壁 首页">
+      <span class="logo-mark" aria-hidden="true">肠壁</span>
+      <span>抠挖他的肠壁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#structure" aria-current="true">壁层解析</a></li>
+        <li><a href="#barrier">屏障机制</a></li>
+        <li><a href="#diet">饮食调理</a></li>
+        <li><a href="#articles">科普问答</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#author">编辑团队</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>肠道壁层结构科普 · 持续更新</span>
+        <h1 id="hero-title">从一层黏膜开始，读懂<em>抠挖他的肠壁</em>背后的结构真相</h1>
+        <p class="lead">“抠挖他的肠壁”常被用来形容对肠道内部结构的精细探查与逐层分辨。真实的肠壁由黏膜层、黏膜下层、肌层与浆膜层依次叠合而成，每一层的形态与功能都不同。本页把复杂的组织学关系拆解成可以理解的层次，并给出日常饮食、排便观察与就诊指征的实用建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#structure">开始了解壁层结构</a>
+          <a class="btn btn-ghost" href="#articles">查看科普问答</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 层</strong><span>肠壁基本分层</span></div>
+          <div><strong>7 天</strong><span>黏膜更新周期量级</span></div>
+          <div><strong>3 类</strong><span>常见观察维度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="显微视角下的肠道黏膜结构示意，呈现肠壁表层的褶皱与绒毛排列" loading="eager" width="900" height="675">
+        <figcaption>肠壁表层由密集的绒毛与隐窝构成，是吸收与屏障功能的第一道界面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="structure" aria-labelledby="structure-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Layer Analysis</span>
+        <h2 id="structure-title">抠挖他的肠壁：四层结构逐层看清</h2>
+        <p>把“抠挖他的肠壁”理解为对肠壁层次的逐层辨析并不困难。肠壁从腔面向外依次是黏膜层、黏膜下层、肌层和浆膜层，层与层之间通过结缔组织、血管与神经束相连。理解层次关系，是判断肠道不适来源的第一步。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">①</div>
+          <h3>黏膜层：吸收与防御前沿</h3>
+          <p>黏膜层最薄却最活跃，由单层柱状上皮、固有层与黏膜肌层组成。上皮细胞之间通过紧密连接蛋白相互嵌合，形成选择性通透的界面。表面上皮的更新速度很快，通常在数日到一周量级完成轮换。</p>
+          <p>当这一层出现充血、水肿或微小糜烂时，最先表现为排便性状改变与腹胀感。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">②</div>
+          <h3>黏膜下层：血管与神经的通道</h3>
+          <p>黏膜下层富含胶原纤维、血管网与黏膜下神经丛，是肠壁的支撑与供血层。它质地疏松，具备一定延展性，负责把黏膜层固定在上皮吸收区，同时输送血液、淋巴与神经信号。</p>
+          <p>这一层的血流状态直接影响黏膜修复速度，局部供血不足会让表层修复变慢。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">③</div>
+          <h3>肌层：推动内容物的节律</h3>
+          <p>肌层通常分为内环、外纵两层平滑肌，中间夹有肌间神经丛。环行收缩与纵行收缩交替，形成推进与搅拌并存的运动模式。肠道节律的稳定，依赖于肌层电活动与神经调控的协同。</p>
+          <p>节律紊乱时，常见的体验是排便次数与形状的波动。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">④</div>
+          <h3>浆膜层：外部的润滑界面</h3>
+          <p>浆膜层由间皮细胞与薄层结缔组织构成，表面光滑，分泌少量浆液以减小肠管之间的摩擦。它同时也是腹腔内器官彼此滑动的缓冲面。</p>
+          <p>这一层的完整性对肠管在腹腔内的自由活动十分重要。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">⑤</div>
+          <h3>绒毛与隐窝：表面积的放大器</h3>
+          <p>小肠绒毛把吸收面积成倍扩展，隐窝底部则容纳干细胞与分泌细胞。绒毛高度与隐窝深度的比例，是评估黏膜状态的常用形态学指标。</p>
+          <p>当绒毛变钝、隐窝加深时，吸收效率与屏障稳定性都会受到影响。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">⑥</div>
+          <h3>厚度与弹性：不是越厚越好</h3>
+          <p>肠壁厚度在肠管不同节段存在明显差异，结肠壁薄于胃壁，直肠与肛管区域又有独特结构。弹性与厚度共同决定了管腔的顺应性。</p>
+          <p>在影像与内镜描述中，壁层层次清晰本身就是一种良好的信号。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="barrier" class="section-alt" aria-labelledby="barrier-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=900&q=70" alt="实验室显微图像风格，表现肠道上皮细胞紧密排列的屏障界面" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem;">
+          <span class="tag">Barrier</span>
+          <h2 id="barrier-title">抠挖他的肠壁，其实是在问屏障是否完整</h2>
+          <p>讨论“抠挖他的肠壁”时，真正核心的问题往往不是解剖本身，而是肠道屏障的完整性。屏障由机械屏障、化学屏障、免疫屏障与生物屏障共同组成，四者彼此依赖。</p>
+        </div>
+        <ul class="list-check">
+          <li><strong>机械屏障：</strong>上皮细胞与紧密连接构成物理隔断，限制大分子与微生物穿过。</li>
+          <li><strong>化学屏障：</strong>黏液层、消化液与分泌型抗体共同形成选择性通透的环境。</li>
+          <li><strong>免疫屏障：</strong>肠道相关淋巴组织持续识别并回应抗原刺激，维持耐受与防御的平衡。</li>
+          <li><strong>生物屏障：</strong>常驻菌群占据生态位，通过代谢产物影响上皮能量与更新速度。</li>
+        </ul>
+        <p style="color:var(--ink-soft);font-size:.95rem;">这四层屏障任何一环出现波动，都可能表现为腹胀、排便习惯改变或对某些食物耐受度下降。观察变化的持续性，比单次的不适更有参考价值。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="diet" aria-labelledby="diet-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Daily Care</span>
+        <h2 id="diet-title">围绕抠挖他的肠壁的日常护理要点</h2>
+        <p>肠壁黏膜的修复依赖稳定的能量供给、充足的膳食纤维与合理的进食节律。以下要点适合作为日常参考，具体方案应结合个人耐受情况调整。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>膳食纤维：可溶与不可溶搭配</h3>
+          <p>可溶性纤维在肠道内形成凝胶状基质，可减缓排空速度并支持菌群代谢；不可溶性纤维增加粪便体积，帮助形成规律排便。燕麦、豆类、菌菇与绿叶蔬菜可以交替出现，避免单次大量摄入引起腹胀。</p>
+          <p>增加纤维摄入时同步提高饮水量，是减少不适的关键。</p>
+        </article>
+        <article class="card">
+          <h3>蛋白质与修复原料</h3>
+          <p>上皮细胞的持续更新需要氨基酸供应，优质蛋白来源包括鸡蛋、鱼禽肉、豆制品与乳制品。分餐摄入比集中在晚餐更有助于稳定吸收。</p>
+          <p>长期极低蛋白饮食可能让黏膜修复原料不足，值得留意。</p>
+        </article>
+        <article class="card">
+          <h3>进食节律与温度</h3>
+          <p>规律的三餐时间有助于形成稳定的肠道运动节律。过烫、过油或大量冰镇饮品会带来额外刺激，尤其在已经出现不适的阶段，建议以温软、清淡为主。</p>
+          <p>细嚼慢咽能减少进入肠道的未充分消化成分。</p>
+        </article>
+        <article class="card">
+          <h3>排便观察的三个维度</h3>
+          <p>观察排便可以从频率、形状与伴随感受三个方面入手。形状较为均匀、次数处于个人稳定区间、排便过程无明显费力感，通常提示状态平稳。</p>
+          <p>记录变化并保留影像资料，有助于就诊时向医生准确描述。</p>
+        </article>
+      </div>
+      <div class="timeline" style="margin-top:2.2rem;">
+        <div class="timeline-item">
+          <h3>第 1 阶段 · 排查干扰因素</h3>
+          <p>回顾近期饮食结构、作息变化与用药情况，找出与症状出现时间重合的可疑环节，并做简单记录。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>第 2 阶段 · 调整饮食结构</h3>
+          <p>在保证基础营养的前提下，逐步调整纤维比例与进食节律，以一到两周为周期观察身体反馈。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>第 3 阶段 · 关注持续信号</h3>
+          <p>若不适持续存在、伴随体重下降或夜间症状，应及时到消化专科就诊，通过规范检查明确原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" class="section-alt" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Knowledge</span>
+        <h2 id="articles-title">抠挖他的肠壁相关科普问答</h2>
+        <p>以下内容围绕肠壁层次、屏障功能与日常观察展开，可按标签筛选，也可直接输入关键词检索。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="壁层" aria-pressed="false">壁层</button>
+          <button class="chip" data-tag="屏障" aria-pressed="false">屏障</button>
+          <button class="chip" data-tag="饮食" aria-pressed="false">饮食</button>
+          <button class="chip" data-tag="就诊" aria-pressed="false">就诊</button>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">检索科普内容</span>
+          <input type="search" id="searchInput" placeholder="检索：黏膜、纤维、排便…" autocomplete="off">
+        </label>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 6 条内容</p>
+
+      <div class="grid-3" id="articleGrid">
+        <article class="card article-card" data-tags="壁层 屏障">
+          <div class="article-meta"><span>壁层解析</span><span class="dot" aria-hidden="true"></span><span>2026-11-18</span></div>
+          <h3>黏膜层为什么最先出现反应</h3>
+          <p>黏膜层直接接触肠腔内容物，任何刺激都会先在这一层留下痕迹。上皮更新快、血管分布密，使它既是防御前沿，也是最早发出信号的位置。</p>
+          <div class="article-actions">
+            <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+            <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="屏障 饮食">
+          <div class="article-meta"><span>屏障机制</span><span class="dot" aria-hidden="true"></span><span>2026-11-26</span></div>
+          <h3>紧密连接与选择性通透</h3>
+          <p>紧密连接像一排可调节的门锁，决定哪些分子可以穿过上皮间隙。它由多种跨膜蛋白与胞内支架蛋白协同维持，受饮食与炎症信号影响。</p>
+          <div class="article-actions">
+            <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+            <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="饮食">
+          <div class="article-meta"><span>饮食调理</span><span class="dot" aria-hidden="true"></span><span>2026-11-09</span></div>
+          <h3>可溶性纤维如何改变粪便质地</h3>
+          <p>可溶性纤维吸水后形成凝胶状基质，使粪便在结肠内保留更多水分。质地的改善往往是纤维结构调整后最早被感知的变化之一。</p>
+          <div class="article-actions">
+            <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">74</span></button>
+            <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="就诊 屏障">
+          <div class="article-meta"><span>就诊指引</span><span class="dot" aria-hidden="true"></span><span>2026-10-28</span></div>
+          <h3>哪些信号提示需要专科评估</h3>
+          <p>持续两周以上的排便习惯改变、伴随明显体重下降、夜间被症状打扰，或粪便带血，都建议尽快到消化专科进行规范检查。</p>
+          <div class="article-actions">
+            <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">153</span></button>
+            <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="壁层 就诊">
+          <div class="article-meta"><span>检查解读</span><span class="dot" aria-hidden="true"></span><span>2026-10-15</span></div>
+          <h3>内镜下如何描述壁层层次</h3>
+          <p>内镜观察关注黏膜色泽、纹理、血管走行与皱襞形态；超声内镜则能分辨肠壁的多层结构，为判断层次是否清晰提供依据。</p>
+          <div class="article-actions">
+            <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">61</span></button>
+            <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="饮食 屏障">
+          <div class="article-meta"><span>菌群视角</span><span class="dot" aria-hidden="true"></span><span>2026-10-02</span></div>
+          <h3>菌群代谢产物与上皮能量供应</h3>
+          <p>部分短链脂肪酸是上皮细胞的重要能量来源，菌群结构稳定时，这类代谢产物的供给也相对稳定，有助于维持黏膜更新节奏。</p>
+          <div class="article-actions">
+            <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">89</span></button>
+            <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">常见疑问</h2>
+        <p>围绕“抠挖他的肠壁”这一话题，读者最常提出的几个问题整理如下，点击标题可展开查看。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">肠壁的四层结构可以自行分辨吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日常观察无法直接分辨组织学层次，只能从排便性状、腹部感受等间接指标推断趋势。真正的层次判断需要依靠影像或内镜等专业检查，由医生结合图像给出描述。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黏膜更新很快，是否意味着损伤容易恢复？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>更新速度快确实有利于修复，但修复质量仍依赖充足的血供、氨基酸与能量供给。若刺激因素持续存在，更新速度也可能被消耗在反复应对上，因此去除干扰因素同样重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">增加膳食纤维后腹胀加重怎么办？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议放缓增加速度，从少量开始，并优先选择质地较软、易消化的种类。同时保证饮水，并观察不同种类纤维的个体差异，避免一次性摄入大量不可溶性纤维。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">屏障功能会不会随时间自然下降？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>屏障功能受年龄、饮食结构、睡眠与整体健康状况共同影响。保持规律作息、均衡饮食与适度运动，有助于维持相对稳定的状态；出现持续不适时应及时就医评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">记录排便情况有参考价值吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有。连续记录频率、形状与伴随感受，可以帮助发现变化规律，也能在就诊时提供准确信息。建议使用统一、简洁的方式记录，避免过度关注单日波动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="author" aria-labelledby="author-title">
+    <div class="wrap">
+      <div class="author-band">
+        <img class="author-avatar" src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=70" alt="抠挖他的肠壁科普栏目编辑团队头像" loading="lazy" width="200" height="200">
+        <div>
+          <h2 id="author-title">关于本栏目</h2>
+          <p>「抠挖他的肠壁」栏目专注于肠道壁层结构与屏障功能的通俗解读，内容由编辑团队参考公开医学资料整理，注重表达准确与可读性。页面内容用于健康科普，不替代专业诊断与治疗建议。</p>
+          <button class="btn btn-ghost" id="authorBtn" type="button">查看编辑说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>抠挖他的肠壁</h3>
+        <p style="font-size:.9rem;">以肠壁层次与肠道屏障为主线，提供可理解、可参照的健康科普内容。内容仅作参考，具体问题请咨询专业医生。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#structure">壁层解析</a></li>
+          <li><a href="#barrier">屏障机制</a></li>
+          <li><a href="#diet">饮食调理</a></li>
+          <li><a href="#articles">科普问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul>
+          <li><a href="#top" id="footerCopy">复制本页链接</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#author">编辑说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抠挖他的肠壁 科普栏目 · 内容仅供参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">编辑说明</h3>
+    <p>本栏目内容围绕肠壁层次、肠道屏障与日常护理展开，编写时参考了公开的解剖学与消化健康科普资料，并以通俗表达呈现。</p>
+    <p>页面中的观察建议适用于一般性了解，不能替代面诊、影像或内镜检查。若症状持续、加重或伴随明显不适，请及时前往正规医疗机构就诊。</p>
+    <p>如发现内容表述存在争议或不准确之处，欢迎通过页面底部的链接反馈，我们会持续校对与修订。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('articleGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var resultCount = document.getElementById('resultCount');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 条内容';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  function showToast(msg){
+    var toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var val = parseInt(num.textContent, 10) || 0;
+      if(pressed){
+        num.textContent = val - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      }else{
+        num.textContent = val + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已点赞，感谢支持');
+      }
+    }else if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var authorBtn = document.getElementById('authorBtn');
+  var modalClose = document.getElementById('modalClose');
+  authorBtn.addEventListener('click', function(){
+    modal.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); authorBtn.focus(); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); authorBtn.focus(); }
+  });
+
+  /* 复制链接 */
+  var footerCopy = document.getElementById('footerCopy');
+  footerCopy.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
